@@ -1,0 +1,239 @@
+.box-shad, .footer .footer:hover, .footer, .products2 .product-section .product-card .product-info .buy-btn, .products2 .product-section .product-card:hover, .products2 .product-section .product-card, .products2, .products .product-section .product-card .product-info .buy-btn, .products .product-section .product-card:hover, .products .product-section .product-card, .products, .content .box .button:hover, .content .box .button, .content .box input:hover, .content .box input, .content .box, .banner {
+  -webkit-box-shadow: 10px 10px 10px black;
+  -moz-box-shadow: 10px 10px 10px black;
+  box-shadow: 10px 10px 10px black;
+}
+
+.transform, .products2 .product-section .product-card .product-info .buy-btn, .products2 .product-section .product-card:hover, .products .product-section .product-card .product-info .buy-btn, .products .product-section .product-card:hover, .content .box .button:hover, .content .box .button, .content .box input:hover, .content .box input, .content .box:hover {
+  transform: scale(1.02);
+  transition: transform 1.5s ease-in-out;
+}
+
+.banner {
+  -webkit-border-radius: 10px;
+  -moz-border-radius: 10px;
+  border-radius: 10px;
+  filter: blur(2px);
+  height: 800px;
+  width: 100%;
+  position: relative;
+  top: 90px;
+}
+
+.content {
+  position: relative;
+  color: white;
+  text-align: center;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 20px;
+  font-weight: bold;
+}
+.content .box {
+  height: 400px;
+  width: 800px;
+  background-color: #D999A6;
+  position: relative;
+  left: 400px;
+  bottom: 400px;
+  -webkit-border-radius: 10px;
+  -moz-border-radius: 10px;
+  border-radius: 10px;
+}
+.content .box input {
+  width: 600px;
+  height: 50px;
+  background-color: wheat;
+  -webkit-border-radius: 50px;
+  -moz-border-radius: 50px;
+  border-radius: 50px;
+  border: 2px solid #D999A6;
+}
+.content .box .button {
+  width: 200px;
+  height: 50px;
+  background-color: wheat;
+  -webkit-border-radius: 50px;
+  -moz-border-radius: 50px;
+  border-radius: 50px;
+  border: #D999A6;
+  position: relative;
+  top: 150px;
+  font-family: cursive;
+}
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: white;
+  width: 100%;
+  overflow-x: hidden;
+}
+
+.products {
+  height: 600px;
+  width: 100%;
+  background-color: #D999A6;
+  position: relative;
+  bottom: 250px;
+  border: 1px solid #D999A6;
+  font-family: cursive;
+  -webkit-border-radius: 10px;
+  -moz-border-radius: 10px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: row;
+}
+.products .product-section {
+  display: flex;
+  align-items: center;
+  padding: 50px;
+  height: 800px;
+  margin-bottom: 80px;
+  position: relative;
+  top: 10px;
+  padding-left: 40px;
+}
+.products .product-section .product-card {
+  background-color: white;
+  -webkit-border-radius: 50px;
+  -moz-border-radius: 50px;
+  border-radius: 50px;
+  overflow: hidden;
+  width: 280px;
+  position: relative;
+  bottom: 100px;
+}
+.products .product-section .product-card .product-image {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  background-color: #D999A6;
+}
+.products .product-section .product-card .product-info {
+  padding: 20px;
+  text-align: center;
+}
+.products .product-section .product-card .product-info .product-name {
+  font-size: 1.3rem;
+  color: hsl(22, 36%, 26%);
+  margin-bottom: 5px;
+  font-family: cursive;
+}
+.products .product-section .product-card .product-info .product-desc {
+  font-size: 0.9rem;
+  color: #9c7b6b;
+  margin-bottom: 10px;
+  font-family: cursive;
+}
+.products .product-section .product-card .product-info .product-price {
+  display: block;
+  font-size: 1.2rem;
+  color: #e9967a;
+  font-weight: 600;
+  margin-bottom: 15px;
+  font-family: cursive;
+}
+.products .product-section .product-card .product-info .buy-btn {
+  background-color: #e9967a;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  -webkit-border-radius: 50px;
+  -moz-border-radius: 50px;
+  border-radius: 50px;
+  cursor: pointer;
+  font-family: cursive;
+}
+.products .product-section .product-card .product-info .buy-btn:hover {
+  background-color: #d6785b;
+}
+
+.products2 {
+  height: 600px;
+  width: 100%;
+  background-color: #D999A6;
+  position: relative;
+  bottom: 250px;
+  border: 1px solid #D999A6;
+  font-family: cursive;
+  -webkit-border-radius: 10px;
+  -moz-border-radius: 10px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: row;
+}
+.products2 .product-section {
+  display: flex;
+  align-items: center;
+  padding: 50px;
+  height: 800px;
+  margin-bottom: 80px;
+  position: relative;
+  top: 10px;
+  padding-left: 40px;
+}
+.products2 .product-section .product-card {
+  background-color: white;
+  -webkit-border-radius: 50px;
+  -moz-border-radius: 50px;
+  border-radius: 50px;
+  overflow: hidden;
+  width: 280px;
+  position: relative;
+  bottom: 100px;
+}
+.products2 .product-section .product-card .product-image {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  background-color: #D999A6;
+}
+.products2 .product-section .product-card .product-info {
+  padding: 20px;
+  text-align: center;
+}
+.products2 .product-section .product-card .product-info .product-name {
+  font-size: 1.3rem;
+  color: hsl(22, 36%, 26%);
+  margin-bottom: 5px;
+  font-family: cursive;
+}
+.products2 .product-section .product-card .product-info .product-desc {
+  font-size: 0.9rem;
+  color: #9c7b6b;
+  margin-bottom: 10px;
+  font-family: cursive;
+}
+.products2 .product-section .product-card .product-info .product-price {
+  display: block;
+  font-size: 1.2rem;
+  color: #e9967a;
+  font-weight: 600;
+  margin-bottom: 15px;
+  font-family: cursive;
+}
+.products2 .product-section .product-card .product-info .buy-btn {
+  background-color: #e9967a;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  -webkit-border-radius: 50px;
+  -moz-border-radius: 50px;
+  border-radius: 50px;
+  cursor: pointer;
+  font-family: cursive;
+}
+.products2 .product-section .product-card .product-info .buy-btn:hover {
+  background-color: #d6785b;
+}
+
+.footer {
+  background-color: #D999A6;
+  width: 100%;
+  height: 100px;
+  -webkit-border-radius: 10px;
+  -moz-border-radius: 10px;
+  border-radius: 10px;
+  margin-top: 20px;
+}
+
+/*# sourceMappingURL=Productcard.css.map */

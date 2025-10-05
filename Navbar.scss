@@ -1,0 +1,44 @@
+
+
+
+    @import 'base';
+
+.navbar {
+  @extend .box-shad;
+  width: 100%; 
+  background-color: $primary-color;
+  height: 80px;
+  transform: scale(1);
+  position: fixed;
+  z-index: 1000;
+  top: 0;
+  left: 0;
+
+
+
+&:hover {
+  @extend .transform;
+
+
+
+.navlink{
+  font-size: 1.1em;
+  font-family: $font-cursive;
+  font-weight: 200; 
+  color: $tertiary-color;
+  margin-right: 60px;
+  @extend .transform;
+   position: relative;
+   left: 40px;
+
+
+
+
+&:hover {
+    @extend .transform;
+
+ 
+}
+}
+}
+}

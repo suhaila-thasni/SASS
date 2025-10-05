@@ -1,0 +1,129 @@
+
+
+
+$primary-color: #D999A6;
+$secondary-color: white;
+$tertiary-color:black;
+$fourth-color: wheat;
+$fifth-color:hsl(22, 36%, 26%);
+$sixth-color:#9c7b6b;
+$seventh-color:#e9967a;
+$eighth-color:#d6785b;
+$font-cursive: cursive;
+
+
+
+
+  .box-shad {
+  -webkit-box-shadow: 10px 10px 10px $tertiary-color;
+  -moz-box-shadow: 10px 10px 10px $tertiary-color;
+  box-shadow: 10px 10px 10px $tertiary-color;
+}
+
+
+
+.transform{
+  
+  transform: scale(1.02); 
+    transition: transform 1.50s ease-in-out;
+}
+
+
+
+
+@mixin border-radius($radius:30px)
+{
+  
+  -webkit-border-radius: $radius;
+  -moz-border-radius: $radius;
+  border-radius: $radius;
+}
+
+
+
+
+
+
+
+
+@mixin products {
+  .product-section {
+    display: flex;
+    align-items: center;
+    padding: 50px;
+    height: 800px;
+    margin-bottom: 80px;
+    position: relative;
+    top: 10px;
+    padding-left: 40px;
+
+    .product-card {
+      background-color: $secondary-color;
+      @extend .box-shad;
+      @include border-radius(50px);
+      overflow: hidden;
+      width: 280px;
+      position: relative;
+      bottom: 100px;
+
+      &:hover {
+        @extend .transform;
+        @extend .box-shad;
+      }
+
+      .product-image {
+        width: 100%;
+        height: 220px;
+        object-fit: cover;
+        background-color: $primary-color;
+      }
+
+      .product-info {
+        padding: 20px;
+        text-align: center;
+
+        .product-name {
+          font-size: 1.3rem;
+          color: $fifth-color;
+          margin-bottom: 5px;
+          font-family: $font-cursive;
+        }
+
+        .product-desc {
+          font-size: 0.9rem;
+          color: $sixth-color;
+          margin-bottom: 10px;
+          font-family: $font-cursive;
+        }
+
+        .product-price {
+          display: block;
+          font-size: 1.2rem;
+          color: $seventh-color;
+          font-weight: 600;
+          margin-bottom: 15px;
+          font-family: $font-cursive;
+        }
+
+        .buy-btn {
+          background-color: $seventh-color;
+          color: $secondary-color;
+          border: none;
+          padding: 10px 20px;
+          @extend .box-shad;
+          @include border-radius(50px);
+          cursor: pointer;
+          font-family: $font-cursive;
+          @extend .transform;
+
+          &:hover {
+            background-color: $eighth-color;
+          }
+        }
+      }
+    }
+  }
+}
+
+
+

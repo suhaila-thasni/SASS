@@ -1,0 +1,152 @@
+@import "base";
+
+
+
+
+.banner {
+  @extend .box-shad;
+  @include border-radius($radius: 10px);
+
+  filter: blur(2px);
+  height: 800px;
+  width: 100%;
+  position: relative;
+  top: 90px;
+}
+
+
+.content {
+  position: relative;
+  color: $secondary-color;
+  text-align: center;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 20px;
+  font-weight: bold;
+
+  .box {
+    height: 400px;
+    width: 800px;
+    background-color: $primary-color;
+    position: relative;
+    left: 400px;
+    bottom: 400px;
+    @extend .box-shad;
+    @include border-radius(10px);
+
+    &:hover {
+      @extend .transform;
+    }
+
+    input {
+      width: 600px;
+      height: 50px;
+      background-color: $fourth-color;
+      @extend .box-shad;
+      @include border-radius(50px);
+      border: 2px solid $primary-color;
+      @extend .transform;
+
+      &:hover {
+        @extend .box-shad;
+        @extend .transform;
+      }
+    }
+
+    .button {
+      width: 200px;
+      height: 50px;
+      background-color: $fourth-color;
+      @extend .box-shad;
+      @include border-radius(50px);
+      border: $primary-color;
+      position: relative;
+      top: 150px;
+      font-family: cursive;
+      @extend .transform;
+
+      &:hover {
+        @extend .transform;
+        @extend .box-shad;
+      }
+    }
+  }
+}
+
+
+
+
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: $secondary-color;
+  width: 100%;
+  overflow-x: hidden;
+}
+
+
+
+
+
+.products {
+  height: 600px;
+  width: 100%;
+  background-color: $primary-color;
+  position: relative;
+  bottom: 250px;
+
+  border: 1px solid $primary-color;
+  font-family: $font-cursive;
+
+  @extend .box-shad;
+  @include border-radius(10px);
+
+  display: flex;
+  flex-direction: row;
+
+  @include products; 
+}
+
+
+ .products2 {
+  height: 600px;
+  width: 100%;
+  background-color: $primary-color;
+  position: relative;
+  bottom: 250px;
+  
+  border: 1px solid $primary-color;
+  font-family: $font-cursive;
+
+  @extend .box-shad;
+  @include border-radius(10px);
+
+  display: flex;
+  flex-direction: row;
+
+  @include products; 
+}
+
+
+
+
+
+
+
+
+
+.footer {
+  background-color: $primary-color;
+  width: 100%;
+  height: 100px;
+
+  @extend .box-shad;
+  @include border-radius($radius: 10px);
+
+  margin-top: 20px;
+
+
+.footer:hover {
+  @extend .box-shad;
+}
+}
